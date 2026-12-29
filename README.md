@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Vondo is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vondo.io/
+Vondo provides a SaaS platform that analyses sales call recordings for infopreneurs, sales teams and managers. It offers AI‑driven scoring, coaching recommendations, dashboards, and integration via its MCP API. The service helps commercial professionals improve performance, track KPIs, and make data‑driven decisions across call handling, team management and agency collaborations.
+
+**Areas:** Sales Coaching · Conversation Intelligence
+
+## Vondo on APIs.io
+
+Everything profiled for Vondo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vondo-io/](https://apis.io/providers/vondo-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Vondo API](https://apis.io/apis/vondo-io/vondo-io-api/) — Vondo API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Vondo Io Webhooks](https://apis.io/asyncapis/vondo-io/vondo-io-webhooks/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GetApiCallsBatchResponse](https://apis.io/schemas/vondo-io/vondo-io-get-api-calls-batch-response/)
+- [GetApiMcpResponse](https://apis.io/schemas/vondo-io/vondo-io-get-api-mcp-response/)
+- [PostApiCallsBatchRequest](https://apis.io/schemas/vondo-io/vondo-io-post-api-calls-batch-request/)
+- [PostApiMcpRequest](https://apis.io/schemas/vondo-io/vondo-io-post-api-mcp-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vondo Io Context](https://apis.io/jsonld/vondo-io/vondo-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vondo API Rules](https://apis.io/rules/vondo-io/vondo-io-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vondo Domain Security](https://apis.io/security/vondo-io/vondo-io-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vondo.io/)
+- [Documentation](https://vondo.io/docs)
+- [Getting started](https://vondo.io/blog/onboarding-commercial-ia-ramp-time)
+- [Support](https://vondo.io/support)
+- [Changelog](https://vondo.io/docs/changelog)
+- [Blog](https://vondo.io/blog)
+- [Security](https://vondo.io/security)
+- [Terms of service](https://vondo.io/legal/terms-of-service)
+- [Privacy policy](https://vondo.io/legal/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 45.6** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 60.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 17.0 |
+
+**Agent readiness 39.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vondo-io/](https://apis.io/providers/vondo-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vondo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vondo-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
